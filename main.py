@@ -1,15 +1,7 @@
-
-
-# import openai
-# from openai import OpenAI
-# import os
-
 import os
 from openai_service import OpenAIService
 from context_manager import ContextManager
 from command_handler import CommandHandler
-
-# client = OpenAI() 
 
 def main():
 
@@ -71,26 +63,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-# START OF FILE
-
-# def get_chat_completion(prompt, model="gpt-4o-mini"):
-  
-#    messages = [
-#       {"role": "user", "content": prompt}
-#     ]
-
-#     # Making the API call
-#    response =client.chat.completions.create(
-#         model=model,
-#         messages=messages,
-#         temperature=0,
-#     )
-
-#    return response.choices[0].message.content
-
-# response = get_chat_completion("Translate into Spanish: A professional NBA player broke a record last night, I'm excited to see him next season!")
-# print(response)
-
-# END OF FILE
